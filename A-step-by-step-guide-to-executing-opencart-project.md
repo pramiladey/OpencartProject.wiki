@@ -1,1 +1,0 @@
-The APP gives you vast market users of Android and Apple Devices. 60% increased rate of returning customers due to APP present in their mobile. Market leader and first APP to take Opencart to mobile devices.
